@@ -1,31 +1,31 @@
 # Homebrew formula for objectexplorer's binary: the server
-# and command line, macOS and Linux. tools/create-release.sh fills 1.0.5 and the
+# and command line, macOS and Linux. tools/create-release.sh fills 1.0.6 and the
 # sha256 of each release tarball. `brew install knockdata/tap/objectexplorer`
 class Objectexplorer < Formula
   desc "The VSCode for Cloud Storage: explore, analyze and search files and buckets"
   homepage "https://objectexplorer.com"
-  version "1.0.5"
+  version "1.0.6"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.5/objectexplorer-mac-arm64.tar.gz"
-      sha256 "cc6168491696262e0132aa521a1cb40f2f3a0445182317b613f16ad95cf7dcfb"
+      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.6/objectexplorer-mac-arm64.tar.gz"
+      sha256 "938e4cc1595b6100a9f9c5530e7247e5737c95baa4a6a6423046a721487e92bf"
     end
     on_intel do
-      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.5/objectexplorer-mac-x64.tar.gz"
-      sha256 "bf6c9ce65194e7d9ab40ab06660654172e71b7910737106ff9c1ea70e9fccc6c"
+      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.6/objectexplorer-mac-x64.tar.gz"
+      sha256 "a7816d76c9dbb5fc0cef70c66d20b0ecb0e8a5810b5b75941d84454d4efdf80a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.5/objectexplorer-linux-arm64.tar.gz"
-      sha256 "47fc1ab093656b0c37bff94cb1ff93d862b75ab0c7c9877286c0dbc450b2a7b9"
+      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.6/objectexplorer-linux-arm64.tar.gz"
+      sha256 "2c9a17201e9f7dd52dd962a212e65bc9d4a4e0aa6732ad3e7c499538cd0355b8"
     end
     on_intel do
-      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.5/objectexplorer-linux-x64.tar.gz"
-      sha256 "678d18bb1cceaebb4e7bdec6d89ecd036bce8058b6223ae79467cbe75f6c1596"
+      url "https://github.com/knockdata/objectexplorer/releases/download/v1.0.6/objectexplorer-linux-x64.tar.gz"
+      sha256 "f3558363137b946d6df1c3472b835a9c13fb5ff6500b9f5d6610a8aceda1b901"
     end
   end
 
