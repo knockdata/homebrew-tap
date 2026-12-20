@@ -1,12 +1,12 @@
 # Homebrew cask for objectexplorer's desktop app: the
 # same code base as the formula's binary, as a macOS .app. tools/create-release.sh
-# fills 1.0.14 and the sha256. `brew install --cask knockdata/tap/objectexplorer-app`
+# fills 1.0.20 and the sha256. `brew install --cask knockdata/tap/objectexplorer-app`
 cask "objectexplorer-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.14"
-  sha256 arm:   "c3ff241d8e1d43cf72eb7ad437fa67dbeea47b8acfb2ad216c3503a4026b77f5",
-         intel: "57f338368b921d5df8403a7e90535514cddcd9755a22e3e7ba3ff0242186015d"
+  version "1.0.20"
+  sha256 arm:   "546c6f1d51a88060397abb8fe029f3549cf003b3c256500f0bbc56bb84470259",
+         intel: "35ff559d0b71da06d4f2e0a7d20db1b18fa614a4f85c6987da51b244b1e19d9d"
 
   url "https://github.com/knockdata/objectexplorer/releases/download/v#{version}/objectexplorer-mac-#{arch}.dmg"
   name "objectexplorer"
